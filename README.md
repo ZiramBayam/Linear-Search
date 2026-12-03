@@ -1,8 +1,8 @@
 # Linear Search
 
-Implementasi pencarian linear untuk tugas Algoritma dan Struktur Data. Program menerima 1–100 bilangan bulat dan satu nilai target, lalu mencetak jumlah kemunculan beserta semua indeksnya, mulai dari indeks 0.
+A linear search implementation for an Algorithms and Data Structures assignment. The program reads 1–100 integers and a target, then prints how many times the target occurs and lists every matching zero-based index.
 
-Lihat [Pseudocode](Pseudocode) atau jalankan implementasi C++:
+Read the [pseudocode](Pseudocode) or run the C++ implementation:
 
 ```bash
 g++ -std=c++17 LinearSearch.cpp -o linear-search
